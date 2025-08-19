@@ -28,7 +28,7 @@ export default function Header() {
           <nav className="flex items-center gap-4 text-sm lg:gap-6">
             {navLinks.map((link) => (
               <Link
-                key={link.href}
+                key={`${link.href}-${link.label}`}
                 href={link.href}
                 className={cn(
                   "transition-colors hover:text-foreground/80",
